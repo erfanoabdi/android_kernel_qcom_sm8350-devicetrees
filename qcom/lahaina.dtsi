@@ -5684,6 +5684,7 @@
 
 #include "lahaina-gpu.dtsi"
 #include "lahaina-thermal.dtsi"
+#include "lahaina-dcvs.dtsi"
 
 &qupv3_se18_4uart {
 	status = "ok";
