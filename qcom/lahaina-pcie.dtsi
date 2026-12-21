@@ -100,7 +100,10 @@
 			<0x100 &apps_smmu 0x1c01 0x1>;
 
 		qcom,boot-option = <0x1>;
-		qcom,drv-supported;
+		/*
+		 * No qcom,drv-supported: handing the WLAN link to AOP while the
+		 * system suspends resets the SoC when it is handed back on 5.10.
+		 */
 		qcom,l1ss-sleep-disable = <0x1>;
 		qcom,drv-l1ss-timeout-us = <5000>;
 		qcom,aux-clk-freq = <20>; /* 19.2 MHz, as msm-5.4 */
